@@ -1,3 +1,4 @@
+#include <sys/un.h>
 // exec.cpp — lean executor surface for a live Boblox Engine state.
 //
 // This is a port of the Xecutor UNC surface that can actually be backed by
